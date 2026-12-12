@@ -406,7 +406,7 @@ jobs:
         uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ steps.iso.outputs.tag }}
-          name: "${{ steps.builddate.outputs.YEAR }}年${{ steps.builddate.outputs.MONTH }}月${{ steps.builddate.outputs.DAY }}日.${{ steps.iso.outputs.tag }}"
+          name: ${{ steps.iso.outputs.tag }}
           body: |
             ISO SHA256: ${{ steps.iso.outputs.iso_sha256 }}
 
